@@ -130,7 +130,12 @@ return [
         ],
 
         // Quantidades que aparecem no formulário de orçamento.
-        'qtd_opcoes' => ['Kit de 20 sacolas', 'Kit de 25 sacolas', 'Kit de 30 sacolas', 'Mais de um kit', '100 sacolas ou mais'],
+        'qtd_opcoes' => [20, 25, 30, 60, 100, 200, 300, 500, 1000],   // quantidade de sacolas de cada kit
+
+        // Frete grátis comprando pelo WhatsApp (0 desliga a regra).
+        'frete_gratis_min' => 60,
+        'frete_gratis_txt' => 'Comprando pelo WhatsApp, a partir de 60 sacolas o frete é grátis.',
+        'frete_gratis_obs' => '*Consulte se essa condição está disponível para sua localização.',
 
         'usos' => ['Lojas de roupas', 'Boutiques', 'Cosméticos', 'Acessórios e bijuterias', 'Calçados', 'Presentes', 'Eventos e feiras', 'Docerias', 'Empresas e brindes'],
 
@@ -157,6 +162,7 @@ return [
             ['p' => 'Tem sacola sem personalização?', 'r' => 'Tem. Nos anúncios há as opções média e grande brancas lisas.'],
             ['p' => 'A sacola aguenta peso?', 'r' => 'Ela é feita em papel offset 180g com fundo reforçado. Gramatura é a espessura do papel: quanto menor, mais frágil a sacola. Por isso usamos papel mais grosso.'],
             ['p' => 'Posso devolver?', 'r' => 'Por ser um produto personalizado com a sua marca, não é possível fazer devolução. Por isso mandamos a prévia para você aprovar antes de imprimir.'],
+            ['p' => 'Tem frete grátis?', 'r' => 'Comprando pelo WhatsApp, a partir de 60 sacolas o frete é grátis. Consulte se essa condição está disponível para sua localização.'],
             ['p' => 'Onde vejo o preço?', 'r' => 'Os preços e o frete aparecem nos nossos anúncios da Shopee e do Mercado Livre, que também oferecem parcelamento no cartão.'],
         ],
 

@@ -232,6 +232,12 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
         <h2>Pedido grande ou com dúvida?</h2>
         <p>Monte sua mensagem e fale direto com a gente no WhatsApp. Ela já vai pronta.</p>
       </div>
+<?php $fgMin = (int)($s['frete_gratis_min'] ?? 0); if ($fgMin): ?>
+      <div class="sac-frete">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 14h24v18H4zM28 20h8l6 7v5H28z" fill="#ffd60a" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="12" cy="34" r="4.5" fill="#fff" stroke="currentColor" stroke-width="3"/><circle cx="35" cy="34" r="4.5" fill="#fff" stroke="currentColor" stroke-width="3"/></svg>
+        <p><strong>Frete grátis*</strong> <?= e($s['frete_gratis_txt']) ?><small><?= e($s['frete_gratis_obs']) ?></small></p>
+      </div>
+<?php endif; ?>
       <form class="sac-form" id="sacForm" action="https://wa.me/<?= e(preg_replace('/\D/', '', $c['whatsapp_numero'])) ?>" method="get" target="_blank">
         <input type="hidden" name="text" value="<?= e($msg) ?>">
         <fieldset>
@@ -242,12 +248,15 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
           <label class="opc"><input type="radio" name="tam" value="G e M"><span>Os dois<small>G e M</small></span></label>
         </fieldset>
         <label class="campo">Quantidade
-          <select name="qtd">
-<?php foreach ($s['qtd_opcoes'] as $q): ?>
-            <option><?= e($q) ?></option>
+          <select name="qtd" id="sacQtd">
+<?php foreach ($s['qtd_opcoes'] as $q): $q = (int)$q; ?>
+            <option value="<?= $q ?>">Kit <?= number_format($q, 0, ',', '.') ?> sacolas<?= ($fgMin && $q >= $fgMin) ? ' · frete grátis*' : '' ?></option>
 <?php endforeach; ?>
           </select>
         </label>
+<?php if ($fgMin): ?>
+        <p class="sac-frete-aviso" id="sacFreteAviso" data-min="<?= $fgMin ?>" hidden>Este kit tem frete grátis pelo WhatsApp. <?= e($s['frete_gratis_obs']) ?></p>
+<?php endif; ?>
         <fieldset>
           <legend>Cor da sacola</legend>
           <label class="opc"><input type="radio" name="cor" value="Branca" checked><span>Branca</span></label>
@@ -338,12 +347,17 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
 (function () {
   var f = document.getElementById('sacForm');
   if (!f) return;
+  var sel = document.getElementById('sacQtd'), av = document.getElementById('sacFreteAviso');
+  var fMin = av ? parseInt(av.getAttribute('data-min'), 10) : 0;
+  function freteOk() { return fMin > 0 && sel && parseInt(sel.value, 10) >= fMin; }
+  function atualiza() { if (av) av.hidden = !freteOk(); }
+  if (sel) { sel.addEventListener('change', atualiza); atualiza(); }
   f.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var d = new FormData(f);
     var txt = 'Olá! Vim pela página das sacolas e quero um orçamento:\n'
       + '• Tamanho: ' + d.get('tam') + '\n'
-      + '• Quantidade: ' + d.get('qtd') + '\n'
+      + '• Quantidade: kit ' + d.get('qtd') + ' sacolas' + (freteOk() ? ' (frete grátis a partir de ' + fMin + '; quero consultar para minha cidade)' : '') + '\n'
       + '• Cor da sacola: ' + d.get('cor') + '\n'
       + '• Cor da alça: ' + d.get('alca') + '\n'
       + '• Arte: ' + d.get('arte')
