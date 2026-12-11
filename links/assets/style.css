@@ -1,0 +1,69 @@
+/* Ei Mah 3D · cores tiradas da logomarca */
+:root{
+  --roxo:#5a1d86; --roxo2:#7b2fb5; --amarelo:#ffd60a; --laranja:#ffa21f;
+  --ciano:#2ec5f2; --ciano2:#8ee6fb; --branco:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100vh;color:var(--roxo);
+  font-family:"Fredoka",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  background-color:var(--ciano);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,.35) 2px, transparent 2.5px),
+    radial-gradient(40rem 26rem at 50% 0, var(--ciano2), transparent 70%);
+  background-size:22px 22px, 100% 100%;
+  background-attachment:fixed;
+}
+.wrap{max-width:440px;margin:0 auto;padding:28px 18px 28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+.perfil{text-align:center;margin-bottom:24px}
+.selo{
+  width:210px;margin:0 auto 16px;background:var(--branco);border-radius:32px;padding:8px;
+  border:4px solid var(--roxo);box-shadow:6px 6px 0 var(--roxo);
+  transform:rotate(-2deg);
+}
+.logo{display:block;width:100%;height:auto;border-radius:24px}
+.sub{
+  display:inline-block;background:var(--amarelo);color:var(--roxo);font-weight:700;font-size:1.05rem;
+  padding:6px 16px;border-radius:999px;border:3px solid var(--roxo);box-shadow:3px 3px 0 var(--roxo);
+}
+.desc{color:var(--roxo);font-weight:500;font-size:1rem;margin-top:14px;line-height:1.35}
+
+.links{display:flex;flex-direction:column;gap:14px}
+.btn{
+  --c:var(--roxo2);
+  display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:20px;
+  background:var(--branco);color:var(--roxo);text-decoration:none;
+  border:3px solid var(--roxo);box-shadow:5px 5px 0 var(--roxo);
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover,.btn:focus-visible{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--roxo);outline:none}
+.btn:focus-visible{outline:3px dashed var(--branco);outline-offset:4px}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--roxo)}
+.ico{
+  flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--c);color:#fff;border:2.5px solid var(--roxo);
+}
+.ico svg{width:24px;height:24px}
+.txt{flex:1;display:flex;flex-direction:column;min-width:0;line-height:1.2}
+.txt strong{font-size:1.15rem;font-weight:700}
+.txt small{color:var(--roxo2);font-weight:500;font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seta{display:grid;color:var(--roxo)}
+.seta svg{width:22px;height:22px}
+
+.btn-whatsapp{--c:#25d366}
+.btn-loja{--c:var(--roxo2)}
+.btn-instagram{--c:linear-gradient(45deg,#f9a825,#e91e63 55%,#8e24aa)}
+.btn-tiktok{--c:#111}
+.btn-shopee{--c:#ee4d2d}
+.btn-mercadolivre{--c:#ffe600}
+.btn-mercadolivre .ico{color:#2d3277}
+
+.destaque{background:var(--amarelo)}
+.destaque .txt small{color:var(--roxo)}
+
+.rodape{text-align:center;color:var(--roxo);font-weight:600;font-size:.85rem;margin-top:30px}
+
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.selo{transform:none}}

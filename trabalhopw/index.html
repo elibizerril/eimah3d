@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ei Mah 3D · Cursos e Eventos de Tecnologia</title>
+  <meta name="description" content="Cursos e oficinas de impressão 3D, modelagem e design gráfico da Ei Mah 3D, em Fortaleza-CE.">
+  <!-- Toda a formatação visual fica no CSS externo (nenhum estilo inline nesta página) -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="topo">
+    <a class="marca" href="https://eimah3d.com.br/">
+      <img src="img/logo.png" alt="Logomarca da Ei Mah 3D: balão de fala azul com o nome em amarelo e uma caneta 3D" width="56" height="56">
+      <span>Ei Mah 3D</span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <ul class="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#cronograma">Cronograma</a></li>
+        <li><a href="#busca">Buscar cursos</a></li>
+        <li><a href="#inscricao" class="menu-destaque">Inscreva-se</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- Aviso de sessão: preenchido pelo script.js quando o aluno já se cadastrou -->
+    <p id="saudacao" class="saudacao" hidden></p>
+
+    <section id="sobre" class="hero">
+      <div class="hero-texto">
+        <h1>Cursos e Eventos de Tecnologia da Ei Mah 3D</h1>
+        <p>Aprenda impressão 3D, modelagem e design gráfico com quem produz peças, brindes e personalizados todos os dias na nossa oficina em Fortaleza-CE.</p>
+        <p>As turmas são pequenas, com prática na impressora desde a primeira aula. Você sai do curso com a sua própria peça impressa.</p>
+        <a class="botao" href="#inscricao">Quero me inscrever</a>
+      </div>
+      <figure class="hero-imagem">
+        <img src="img/jogo-dinossauro-3d.jpg" alt="Duas crianças brincando com o Jogo Equilíbrio Dinossauro, peças coloridas impressas em 3D pela Ei Mah 3D" width="450" height="450">
+        <figcaption>Projeto real feito na nossa oficina: Jogo Equilíbrio Dinossauro, impresso em 3D.</figcaption>
+      </figure>
+    </section>
+
+    <section id="beneficios">
+      <h2>Por que estudar com a gente</h2>
+      <p>Os cursos foram pensados para quem quer tirar ideias do papel e transformar em produto.</p>
+      <ul class="beneficios">
+        <li>Aulas práticas com impressoras 3D de verdade</li>
+        <li>Turmas reduzidas, com no máximo 10 alunos</li>
+        <li>Material e filamento inclusos nas oficinas</li>
+        <li>Certificado digital ao final de cada curso</li>
+        <li>Dicas para vender suas peças na Shopee e no Mercado Livre</li>
+      </ul>
+    </section>
+
+    <section id="cronograma">
+      <h2>Cronograma de cursos e eventos</h2>
+      <p>Confira as próximas turmas. Use a busca abaixo para filtrar por área ou nível.</p>
+      <div class="tabela-rolagem">
+        <table id="tabela-cursos">
+          <caption>Turmas de janeiro e fevereiro de 2027</caption>
+          <thead>
+            <tr>
+              <th scope="col">Curso / Evento</th>
+              <th scope="col">Área</th>
+              <th scope="col">Nível</th>
+              <th scope="col">Data</th>
+              <th scope="col">Carga horária</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-area="impressao3d" data-nivel="basico">
+              <td>Introdução à Impressão 3D</td>
+              <td>Impressão 3D</td>
+              <td>Básico</td>
+              <td>11/01/2027</td>
+              <td>8 h</td>
+            </tr>
+            <tr data-area="modelagem" data-nivel="basico">
+              <td>Modelagem 3D com Tinkercad</td>
+              <td>Modelagem</td>
+              <td>Básico</td>
+              <td>18/01/2027</td>
+              <td>12 h</td>
+            </tr>
+            <tr data-area="modelagem" data-nivel="intermediario">
+              <td>Modelagem paramétrica com Fusion 360</td>
+              <td>Modelagem</td>
+              <td>Intermediário</td>
+              <td>25/01/2027</td>
+              <td>16 h</td>
+            </tr>
+            <tr data-area="design" data-nivel="basico">
+              <td>Design gráfico para sacolas e embalagens</td>
+              <td>Design gráfico</td>
+              <td>Básico</td>
+              <td>01/02/2027</td>
+              <td>10 h</td>
+            </tr>
+            <tr data-area="impressao3d" data-nivel="avancado">
+              <td>Calibração e manutenção de impressoras</td>
+              <td>Impressão 3D</td>
+              <td>Avançado</td>
+              <td>08/02/2027</td>
+              <td>8 h</td>
+            </tr>
+            <tr data-area="evento" data-nivel="basico">
+              <td>Encontro Maker de Fortaleza (evento gratuito)</td>
+              <td>Evento</td>
+              <td>Básico</td>
+              <td>20/02/2027</td>
+              <td>4 h</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="resultado-busca" class="resultado-busca" hidden></p>
+    </section>
+
+    <!-- ============ FORMULÁRIO 1: BUSCA DE CURSOS (MÉTODO GET) ============
+         A busca usa GET porque não envia dados sensíveis: os filtros vão
+         para a URL como parâmetros (ex.: index.html?area=modelagem&nivel=basico).
+         Assim o resultado pode ser salvo nos favoritos, compartilhado e
+         reaberto com o mesmo filtro. -->
+    <section id="busca">
+      <h2>Buscar cursos</h2>
+      <p>Escolha a área e o nível. Depois de buscar, repare que os filtros aparecem na barra de endereço do navegador.</p>
+      <form class="formulario" action="index.html" method="get">
+        <div class="campo">
+          <label for="busca-termo">Palavra-chave</label>
+          <input type="search" id="busca-termo" name="termo" placeholder="Ex.: Tinkercad">
+        </div>
+        <div class="campo">
+          <label for="busca-area">Área</label>
+          <select id="busca-area" name="area">
+            <option value="">Todas</option>
+            <option value="impressao3d">Impressão 3D</option>
+            <option value="modelagem">Modelagem</option>
+            <option value="design">Design gráfico</option>
+            <option value="evento">Eventos</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="busca-nivel">Nível</label>
+          <select id="busca-nivel" name="nivel">
+            <option value="">Todos</option>
+            <option value="basico">Básico</option>
+            <option value="intermediario">Intermediário</option>
+            <option value="avancado">Avançado</option>
+          </select>
+        </div>
+        <div class="acoes">
+          <button type="submit" class="botao">Buscar</button>
+          <a class="botao botao-secundario" href="index.html#busca">Limpar filtros</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============ FORMULÁRIO 2: INSCRIÇÃO DO ALUNO (MÉTODO POST) ============
+         POR QUE POST E NÃO GET?
+         Este formulário envia dados pessoais (nome, e-mail, idade) e uma SENHA.
+         Com GET, esses dados iriam na própria URL, por exemplo:
+           inscricao.php?nome=Ana&email=ana@email.com&senha=123456
+         e assim ficariam:
+           1) visíveis na barra de endereço, para quem estiver olhando a tela;
+           2) gravados no histórico do navegador e nos favoritos;
+           3) registrados nos logs do servidor e de proxies no caminho;
+           4) enviados a outros sites no cabeçalho Referer;
+           5) limitados pelo tamanho máximo de uma URL.
+         Com POST, os dados viajam no CORPO da requisição HTTP, fora da URL.
+         Mesmo assim, em produção o envio deve usar HTTPS, que criptografa o
+         corpo da requisição no caminho entre o navegador e o servidor. -->
+    <section id="inscricao">
+      <h2>Inscrição de aluno</h2>
+      <p>Preencha seus dados para garantir a vaga. A idade mínima para os cursos é de 16 anos.</p>
+      <form id="form-inscricao" class="formulario" action="inscricao.php" method="post" novalidate>
+        <div class="campo">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="campo">
+          <label for="idade">Idade</label>
+          <input type="number" id="idade" name="idade" min="1" max="120" required>
+        </div>
+        <div class="campo">
+          <label for="curso">Curso desejado</label>
+          <select id="curso" name="curso" required>
+            <option value="">Selecione</option>
+            <option>Introdução à Impressão 3D</option>
+            <option>Modelagem 3D com Tinkercad</option>
+            <option>Modelagem paramétrica com Fusion 360</option>
+            <option>Design gráfico para sacolas e embalagens</option>
+            <option>Calibração e manutenção de impressoras</option>
+            <option>Encontro Maker de Fortaleza</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="senha">Crie uma senha</label>
+          <input type="password" id="senha" name="senha" minlength="6" autocomplete="new-password" required>
+        </div>
+        <div class="acoes">
+          <button type="submit" class="botao">Enviar inscrição</button>
+        </div>
+        <!-- Área onde o script.js mostra o aviso (menor de 16) ou a confirmação -->
+        <p id="mensagem" class="mensagem" role="alert" hidden></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="rodape">
+    <p>Ei Mah 3D · Gráfica e impressão 3D · Fortaleza-CE</p>
+    <nav aria-label="Links do rodapé">
+      <a href="https://eimah3d.com.br/">Site principal</a>
+      <a href="https://www.instagram.com/eimah3d/">Instagram</a>
+      <a href="https://wa.me/5585987212189">WhatsApp</a>
+    </nav>
+    <p class="creditos">Protótipo acadêmico desenvolvido para a disciplina de Desenvolvimento Web.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

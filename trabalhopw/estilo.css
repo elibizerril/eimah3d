@@ -1,0 +1,376 @@
+/* =========================================================
+   estilo.css · Ei Mah 3D · Cursos e Eventos de Tecnologia
+   Identidade visual do site eimah3d.com.br: ciano dominante,
+   amarelo de apoio, roxo como cor de texto e contornos.
+   ========================================================= */
+
+:root {
+  --roxo: #5a1d86;
+  --roxo-claro: #7b2fb5;
+  --amarelo: #ffd60a;
+  --ciano: #2ec5f2;
+  --ciano-claro: #c9f3fd;
+  --branco: #ffffff;
+  --vermelho: #c0262d;
+  --verde: #1d7a3a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--roxo);
+  background-color: var(--ciano);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- Cabeçalho e navegação ---------- */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 4vw;
+  background-color: var(--branco);
+  border-bottom: 4px solid var(--roxo);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--roxo);
+  text-decoration: none;
+}
+
+.marca img {
+  width: 56px;
+  border-radius: 12px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* SELETOR DESCENDENTE: qualquer <a> que esteja dentro de um <nav>,
+   em qualquer nível (aqui o <a> está dentro de ul > li). */
+nav a {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--roxo);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: var(--ciano-claro);
+}
+
+nav a.menu-destaque {
+  background-color: var(--amarelo);
+  border: 3px solid var(--roxo);
+}
+
+/* ---------- Conteúdo principal ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 4vw 48px;
+}
+
+section {
+  margin-top: 28px;
+  padding: 28px;
+  background-color: var(--branco);
+  border: 4px solid var(--roxo);
+  border-radius: 24px;
+  box-shadow: 8px 8px 0 var(--roxo);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 1.6rem;
+}
+
+/* SELETOR FILHO DIRETO: só os <p> que são filhos imediatos de uma
+   <section>. O <p> do hero (que está dentro de .hero-texto) e o
+   <p id="mensagem"> (dentro do <form>) NÃO são atingidos. */
+section > p {
+  margin: 0 0 16px;
+  font-size: 1.05rem;
+  color: var(--roxo-claro);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 28px;
+  align-items: center;
+  background-color: var(--amarelo);
+}
+
+.hero-texto p {
+  margin: 0 0 14px;
+}
+
+.hero-imagem {
+  margin: 0;
+}
+
+.hero-imagem img {
+  border: 4px solid var(--roxo);
+  border-radius: 20px;
+}
+
+.hero-imagem figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+.saudacao {
+  margin: 0;
+  padding: 14px 20px;
+  font-weight: 700;
+  background-color: var(--branco);
+  border: 3px dashed var(--roxo);
+  border-radius: 16px;
+}
+
+/* ---------- Lista de benefícios ---------- */
+.beneficios {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+}
+
+.beneficios li {
+  padding: 12px 16px;
+  background-color: var(--ciano-claro);
+  border: 2px solid var(--roxo);
+  border-radius: 14px;
+}
+
+.beneficios li::before {
+  content: "✔ ";
+  font-weight: 700;
+}
+
+/* ---------- Tabela do cronograma ---------- */
+.tabela-rolagem {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 3px solid var(--roxo);
+}
+
+caption {
+  padding: 8px;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 10px 14px;
+  text-align: left;
+  border: 1px solid var(--roxo);
+}
+
+th {
+  color: var(--branco);
+  background-color: var(--roxo);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--ciano-claro);
+}
+
+tbody tr:hover {
+  background-color: #fff3a8;
+}
+
+/* classe aplicada pelo script.js às linhas que não passam no filtro GET */
+tr.oculta {
+  display: none;
+}
+
+.resultado-busca {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* ---------- Formulários ---------- */
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: 700;
+}
+
+input,
+select {
+  min-height: 46px;
+  padding: 8px 12px;
+  font: inherit;
+  color: var(--roxo);
+  background-color: var(--branco);
+  border: 3px solid var(--roxo);
+  border-radius: 12px;
+}
+
+input:focus,
+select:focus {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 2px;
+}
+
+input.erro {
+  border-color: var(--vermelho);
+}
+
+.acoes {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ---------- Botões ---------- */
+.botao {
+  display: inline-block;
+  padding: 12px 24px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--roxo);
+  text-decoration: none;
+  cursor: pointer;
+  background-color: var(--amarelo);
+  border: 3px solid var(--roxo);
+  border-radius: 16px;
+  box-shadow: 5px 5px 0 var(--roxo);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.botao:hover,
+.botao:focus-visible {
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0 var(--roxo);
+}
+
+.hero .botao {
+  background-color: var(--branco);
+}
+
+.botao-secundario {
+  background-color: var(--ciano-claro);
+}
+
+.botao-pequeno {
+  margin-left: 10px;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+  box-shadow: 3px 3px 0 var(--roxo);
+}
+
+/* ---------- Mensagens do script.js ---------- */
+.mensagem {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 14px 18px;
+  font-weight: 700;
+  border-radius: 14px;
+}
+
+.mensagem.aviso {
+  color: var(--vermelho);
+  background-color: #ffe3e3;
+  border: 3px solid var(--vermelho);
+}
+
+.mensagem.sucesso {
+  color: var(--verde);
+  background-color: #dcf7e3;
+  border: 3px solid var(--verde);
+}
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  padding: 28px 4vw;
+  text-align: center;
+  color: var(--branco);
+  background-color: var(--roxo);
+}
+
+.rodape p {
+  margin: 6px 0;
+}
+
+/* SELETOR FILHO DIRETO: links que são filhos imediatos do nav do rodapé */
+.rodape nav > a {
+  color: var(--amarelo);
+}
+
+.rodape nav > a:hover {
+  color: var(--roxo);
+  background-color: var(--amarelo);
+}
+
+.creditos {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* ---------- Telas pequenas ---------- */
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,10 @@
+Coloque aqui as fotos do site (JPG, PNG ou WEBP, de preferência quadradas, até ~300 KB cada).
+Os nomes precisam bater com os de inc/config.php:
+  Destaques: sacola.jpg, porta-terco-aparecida.jpg, porta-terco-branco.jpg, enfeites-natal.jpg
+  Trabalhos: trabalho-1.jpg ... trabalho-6.jpg
+Enquanto a foto não existir, o site mostra o quadro "foto em breve".
+  Banner das sacolas: sacola-2.jpg ... sacola-6.jpg (lista em 'banner' > 'fotos')
+  Vídeo do banner: assets/video/sacola.mp4 (MP4 H.264, sem som, vertical)
+  Página das sacolas (sacolas.php): fotos em 'sacolas' > 'fotos' (sacola.jpg, sacola-2.jpg ... sacola-6.jpg).
+  Preços, prazo, pedido mínimo e perguntas da página das sacolas: inc/config.php, bloco 'sacolas'.
+  Vídeo sem som da página das sacolas: assets/video/sacola-site.mp4 (capa sacola-site-capa.jpg), campo 'video' no bloco 'sacolas'.
