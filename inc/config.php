@@ -131,7 +131,7 @@ return [
                 'Mais resistente a respingos e umidade',
                 'Acabamento premium, ideal para marcas sofisticadas',
             ],
-            'medida' => '35 × 23 × 9 cm (largura × altura × profundidade)',
+            'medida' => 'Grande (G) 35 × 23 × 9 cm e média (M) 16 × 23 × 6,5 cm',   // largura × altura × profundidade
             'video'  => 'assets/video/sacola-laminada.mp4',        // sem som, toca sozinho em loop
             'video_capa' => 'assets/video/sacola-laminada-capa.jpg',
             'fotos'  => ['laminada-1.jpg', 'laminada-2.jpg'],

@@ -179,7 +179,7 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
           <p class="selo-novo">Novidade</p>
           <h2><?= e($lam['titulo']) ?></h2>
           <p><?= e($lam['texto']) ?></p>
-          <?php if (!empty($lam['medida'])): ?><p class="lam-medida"><strong>Medida:</strong> <?= e($lam['medida']) ?></p><?php endif; ?>
+          <?php if (!empty($lam['medida'])): ?><p class="lam-medida"><strong>Tamanhos:</strong> <?= e($lam['medida']) ?></p><?php endif; ?>
         </div>
         <div class="lam-opcoes">
 <?php foreach ($lam['opcoes'] as $o): ?>
