@@ -111,9 +111,27 @@ return [
         'compra' => [
             ['Vendida em', 'Kits de 20, 25 ou 30 sacolas. Para mais, é só adicionar mais kits.'],
             ['Opções', 'Média ou grande, personalizada ou branca lisa'],
+            ['Acabamento', 'Normal ou laminada, com brilho ou fosca (novidade)'],
             ['Produção', 'Sob encomenda: envio cerca de 12 dias após a compra'],
             ['Envio', 'De Fortaleza-CE para todo o Brasil'],
             ['Pagamento', 'Pelas formas da Shopee e do Mercado Livre, inclusive parcelado no cartão'],
+        ],
+
+        // SACOLA LAMINADA (novidade). 'ativo' => false esconde tudo da laminada na página.
+        'laminada' => [
+            'ativo'  => true,
+            'titulo' => 'Novidade: sacola laminada',
+            'texto'  => 'A mesma sacola personalizada, agora com uma película de laminação por cima da impressão. Fica com cara de embalagem de grife e mais protegida no dia a dia.',
+            'opcoes' => [
+                ['nome' => 'Brilho', 'classe' => 'brilho', 'texto' => 'Cores mais vivas e um reflexo brilhante que chama atenção na vitrine.'],
+                ['nome' => 'Fosco',  'classe' => 'fosco',  'texto' => 'Sem reflexo, com toque suave e visual elegante e moderno.'],
+            ],
+            'beneficios' => [
+                'Protege a impressão contra riscos e desgaste',
+                'Mais resistente a respingos e umidade',
+                'Acabamento premium, ideal para marcas sofisticadas',
+            ],
+            'url' => 'https://shopee.com.br/product/838345614/58275557097/',
         ],
 
         // Aviso em destaque no topo da página ('' esconde).
@@ -162,6 +180,8 @@ return [
             ['p' => 'Tem sacola sem personalização?', 'r' => 'Tem. Nos anúncios há as opções média e grande brancas lisas.'],
             ['p' => 'A sacola aguenta peso?', 'r' => 'Ela é feita em papel offset 180g com fundo reforçado. Gramatura é a espessura do papel: quanto menor, mais frágil a sacola. Por isso usamos papel mais grosso.'],
             ['p' => 'Posso devolver?', 'r' => 'Por ser um produto personalizado com a sua marca, não é possível fazer devolução. Por isso mandamos a prévia para você aprovar antes de imprimir.'],
+            ['p' => 'O que é a sacola laminada?', 'r' => 'É a nossa sacola personalizada com uma película de laminação aplicada sobre a impressão. Ela deixa o acabamento mais bonito e protege a arte contra riscos e respingos. Você escolhe entre brilho ou fosco.'],
+            ['p' => 'Brilho ou fosco: qual escolher?', 'r' => 'O brilho deixa as cores mais vivas e chamativas. O fosco é mais discreto e elegante, com toque suave e sem reflexo. Se ficar em dúvida, fale com a gente que ajudamos a escolher pela sua marca.'],
             ['p' => 'Tem frete grátis?', 'r' => 'Comprando pelo WhatsApp, a partir de 60 sacolas o frete é grátis. Consulte se essa condição está disponível para sua localização.'],
             ['p' => 'Onde vejo o preço?', 'r' => 'Os preços e o frete aparecem nos nossos anúncios da Shopee e do Mercado Livre, que também oferecem parcelamento no cartão.'],
         ],

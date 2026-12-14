@@ -7,8 +7,9 @@ $s = $c['sacolas'];
 $msg = $s['whatsapp_mensagem'];
 $shopee = $s['shopee_url'] ?? ($b['url'] ?? '');
 $ml = $s['ml_url'] ?? '';
+$lam = (!empty($s['laminada']['ativo'])) ? $s['laminada'] : null;
 $fotos = array_values(array_filter(array_map('foto', $s['fotos'])));
-$desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 cm) e M, papel 180g reforçado, alça de poliéster, enviadas montadas. Kits de 20, 25 ou 30. Compre na Shopee ou no Mercado Livre.';
+$desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 cm) e M, papel 180g reforçado, alça de poliéster, enviadas montadas. Opção laminada com brilho ou fosca. Kits de 20, 25 ou 30. Compre na Shopee ou no Mercado Livre.';
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -44,6 +45,7 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
   <nav class="menu" aria-label="Menu">
     <a href="#video">Vídeo</a>
     <a href="#tamanhos">Tamanhos</a>
+    <?php if ($lam): ?><a href="#laminada">Laminada</a><?php endif; ?>
     <a href="#comprar">Preços</a>
     <a href="#como-pedir">Como pedir</a>
     <a href="#duvidas">Dúvidas</a>
@@ -69,6 +71,8 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
           <li>Papel 180g reforçado</li>
           <li>Vai montada e colada</li>
           <li>Kits de 20, 25 ou 30 sacolas</li>
+<?php if ($lam): ?>          <li class="selo-lam">Novo: laminada brilho ou fosca</li>
+<?php endif; ?>
           <li>Envio para todo o Brasil</li>
         </ul>
         <div class="acoes">
@@ -140,6 +144,9 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
 <?php foreach ($b['especificacoes'] as $sp): ?>
         <div><dt><?= e($sp[0]) ?></dt><dd><?= e($sp[1]) ?></dd></div>
 <?php endforeach; ?>
+<?php if ($lam): ?>
+        <div><dt>Laminação</dt><dd>Opcional: brilho ou fosca</dd></div>
+<?php endif; ?>
       </dl>
       <div class="sac-box">
         <h3>Por que ter a sua</h3>
@@ -158,6 +165,40 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
     </div>
   </section>
 
+<?php if ($lam): ?>
+  <!-- SACOLA LAMINADA -->
+  <section class="faixa faixa-branca" id="laminada">
+    <div class="cab">
+      <p class="selo-novo">Novidade</p>
+      <h2><?= e($lam['titulo']) ?></h2>
+      <p><?= e($lam['texto']) ?></p>
+    </div>
+    <div class="lam-opcoes">
+<?php foreach ($lam['opcoes'] as $o): ?>
+      <article class="lam-card">
+        <div class="lam-amostra lam-<?= e($o['classe']) ?>" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><path d="M42 34v-8a18 18 0 0 1 36 0v8" fill="none" stroke="#5a1d86" stroke-width="6" stroke-linecap="round"/><path d="M18 34h84l-6 74H24z" fill="#2ec5f2" stroke="#5a1d86" stroke-width="6" stroke-linejoin="round"/><path d="M36 64h48M42 78h36" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+          <span class="lam-reflexo"></span>
+        </div>
+        <div>
+          <h3>Laminada <?= e(mb_strtolower($o['nome'])) ?></h3>
+          <p><?= e($o['texto']) ?></p>
+        </div>
+      </article>
+<?php endforeach; ?>
+    </div>
+    <ul class="difs lam-difs">
+<?php foreach ($lam['beneficios'] as $bn): ?>
+      <li><?= $ico['ok'] ?><?= e($bn) ?></li>
+<?php endforeach; ?>
+    </ul>
+    <div class="acoes">
+      <?php if (!empty($lam['url'])): ?><a class="bt bt-shopee" href="<?= e($lam['url']) ?>" target="_blank" rel="noopener"><?= $ico['loja'] ?>Ver a laminada na Shopee</a><?php endif; ?>
+      <a class="bt bt-verde" href="<?= e(wa($c, 'Olá! Vim pela página das sacolas e quero saber da sacola laminada.')) ?>" target="_blank" rel="noopener"><?= $ico['wa'] ?>Perguntar no WhatsApp</a>
+    </div>
+  </section>
+<?php endif; ?>
+
   <!-- ONDE COMPRAR -->
   <section class="faixa faixa-amarela" id="comprar">
     <div class="cab">
@@ -170,6 +211,11 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
         <a class="sac-loja loja-shopee" href="<?= e($shopee) ?>" target="_blank" rel="noopener">
           <span class="r-ico r-shopee"><?= $redesIco['shopee'] ?? '' ?></span>
           <span><strong>Comprar na Shopee</strong><small>Ver preços e opções →</small></span>
+        </a>
+<?php endif; if ($lam && !empty($lam['url'])): ?>
+        <a class="sac-loja loja-shopee" href="<?= e($lam['url']) ?>" target="_blank" rel="noopener">
+          <span class="r-ico r-shopee"><?= $redesIco['shopee'] ?? '' ?></span>
+          <span><strong>Sacola laminada na Shopee</strong><small>Brilho ou fosca · ver preços →</small></span>
         </a>
 <?php endif; if ($ml): ?>
         <a class="sac-loja loja-ml" href="<?= e($ml) ?>" target="_blank" rel="noopener">
@@ -256,6 +302,15 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
         </label>
 <?php if ($fgMin): ?>
         <p class="sac-frete-aviso" id="sacFreteAviso" data-min="<?= $fgMin ?>" hidden>Este kit tem frete grátis pelo WhatsApp. <?= e($s['frete_gratis_obs']) ?></p>
+<?php endif; ?>
+<?php if ($lam): ?>
+        <fieldset>
+          <legend>Acabamento</legend>
+          <label class="opc"><input type="radio" name="acab" value="Sem laminação" checked><span>Sem laminação</span></label>
+<?php foreach ($lam['opcoes'] as $o): ?>
+          <label class="opc"><input type="radio" name="acab" value="Laminada <?= e(mb_strtolower($o['nome'])) ?>"><span>Laminada <?= e(mb_strtolower($o['nome'])) ?></span></label>
+<?php endforeach; ?>
+        </fieldset>
 <?php endif; ?>
         <fieldset>
           <legend>Cor da sacola</legend>
@@ -358,6 +413,7 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
     var txt = 'Olá! Vim pela página das sacolas e quero um orçamento:\n'
       + '• Tamanho: ' + d.get('tam') + '\n'
       + '• Quantidade: kit ' + d.get('qtd') + ' sacolas' + (freteOk() ? ' (frete grátis a partir de ' + fMin + '; quero consultar para minha cidade)' : '') + '\n'
+      + (d.get('acab') ? '• Acabamento: ' + d.get('acab') + '\n' : '')
       + '• Cor da sacola: ' + d.get('cor') + '\n'
       + '• Cor da alça: ' + d.get('alca') + '\n'
       + '• Arte: ' + d.get('arte')
