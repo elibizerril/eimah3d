@@ -168,34 +168,51 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
 <?php if ($lam): ?>
   <!-- SACOLA LAMINADA -->
   <section class="faixa faixa-branca" id="laminada">
-    <div class="cab">
-      <p class="selo-novo">Novidade</p>
-      <h2><?= e($lam['titulo']) ?></h2>
-      <p><?= e($lam['texto']) ?></p>
-    </div>
-    <div class="lam-opcoes">
+    <div class="lam-topo<?= !empty($lam['video']) ? '' : ' sem-video' ?>">
+<?php if (!empty($lam['video'])): ?>
+      <div class="video-moldura lam-video">
+        <video class="auto-visivel" src="<?= e($lam['video']) ?>" poster="<?= e($lam['video_capa'] ?? '') ?>" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da sacola laminada"></video>
+      </div>
+<?php endif; ?>
+      <div>
+        <div class="cab">
+          <p class="selo-novo">Novidade</p>
+          <h2><?= e($lam['titulo']) ?></h2>
+          <p><?= e($lam['texto']) ?></p>
+          <?php if (!empty($lam['medida'])): ?><p class="lam-medida"><strong>Medida:</strong> <?= e($lam['medida']) ?></p><?php endif; ?>
+        </div>
+        <div class="lam-opcoes">
 <?php foreach ($lam['opcoes'] as $o): ?>
-      <article class="lam-card">
-        <div class="lam-amostra lam-<?= e($o['classe']) ?>" aria-hidden="true">
-          <svg viewBox="0 0 120 120"><path d="M42 34v-8a18 18 0 0 1 36 0v8" fill="none" stroke="#5a1d86" stroke-width="6" stroke-linecap="round"/><path d="M18 34h84l-6 74H24z" fill="#2ec5f2" stroke="#5a1d86" stroke-width="6" stroke-linejoin="round"/><path d="M36 64h48M42 78h36" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
-          <span class="lam-reflexo"></span>
-        </div>
-        <div>
-          <h3>Laminada <?= e(mb_strtolower($o['nome'])) ?></h3>
-          <p><?= e($o['texto']) ?></p>
-        </div>
-      </article>
+          <article class="lam-card">
+            <div class="lam-amostra lam-<?= e($o['classe']) ?>" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><path d="M42 34v-8a18 18 0 0 1 36 0v8" fill="none" stroke="#5a1d86" stroke-width="6" stroke-linecap="round"/><path d="M18 34h84l-6 74H24z" fill="#2ec5f2" stroke="#5a1d86" stroke-width="6" stroke-linejoin="round"/><path d="M36 64h48M42 78h36" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+              <span class="lam-reflexo"></span>
+            </div>
+            <div>
+              <h3>Laminada <?= e(mb_strtolower($o['nome'])) ?></h3>
+              <p><?= e($o['texto']) ?></p>
+            </div>
+          </article>
 <?php endforeach; ?>
-    </div>
-    <ul class="difs lam-difs">
+        </div>
+        <ul class="difs lam-difs">
 <?php foreach ($lam['beneficios'] as $bn): ?>
-      <li><?= $ico['ok'] ?><?= e($bn) ?></li>
+          <li><?= $ico['ok'] ?><?= e($bn) ?></li>
 <?php endforeach; ?>
-    </ul>
-    <div class="acoes">
-      <?php if (!empty($lam['url'])): ?><a class="bt bt-shopee" href="<?= e($lam['url']) ?>" target="_blank" rel="noopener"><?= $ico['loja'] ?>Ver a laminada na Shopee</a><?php endif; ?>
-      <a class="bt bt-verde" href="<?= e(wa($c, 'Olá! Vim pela página das sacolas e quero saber da sacola laminada.')) ?>" target="_blank" rel="noopener"><?= $ico['wa'] ?>Perguntar no WhatsApp</a>
+        </ul>
+        <div class="acoes">
+          <?php if (!empty($lam['url'])): ?><a class="bt bt-shopee" href="<?= e($lam['url']) ?>" target="_blank" rel="noopener"><?= $ico['loja'] ?>Ver a laminada na Shopee</a><?php endif; ?>
+          <a class="bt bt-verde" href="<?= e(wa($c, 'Olá! Vim pela página das sacolas e quero saber da sacola laminada.')) ?>" target="_blank" rel="noopener"><?= $ico['wa'] ?>Perguntar no WhatsApp</a>
+        </div>
+      </div>
     </div>
+<?php $lamFotos = array_values(array_filter(array_map('foto', $lam['fotos'] ?? []))); if ($lamFotos): ?>
+    <div class="lam-fotos">
+<?php foreach ($lamFotos as $f): ?>
+      <a href="<?= e($f) ?>" target="_blank" rel="noopener"><img src="<?= e($f) ?>" alt="Sacola laminada personalizada" loading="lazy"></a>
+<?php endforeach; ?>
+    </div>
+<?php endif; ?>
   </section>
 <?php endif; ?>
 
@@ -388,16 +405,15 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
 (function () {
   // Vídeo da seção "Veja de perto": toca sozinho, sem som, quando aparece na tela,
   // fica em loop enquanto está visível e pausa quando o cliente rola para longe.
-  var v = document.getElementById('vidSacola');
-  if (!v) return;
-  v.muted = true;
-  function tocar() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  var vids = document.querySelectorAll('#vidSacola, video.auto-visivel');
+  if (!vids.length) return;
+  function tocar(v) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
   if ('IntersectionObserver' in window) {
     var visivel = new IntersectionObserver(function (es) {
-      es.forEach(function (en) { if (en.isIntersecting) tocar(); else v.pause(); });
+      es.forEach(function (en) { if (en.isIntersecting) tocar(en.target); else en.target.pause(); });
     }, { threshold: 0.35 });
-    visivel.observe(v);
-  } else { tocar(); }
+    vids.forEach(function (v) { visivel.observe(v); });
+  } else { vids.forEach(tocar); }
 })();
 (function () {
   var f = document.getElementById('sacForm');

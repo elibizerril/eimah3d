@@ -8,3 +8,4 @@ Enquanto a foto não existir, o site mostra o quadro "foto em breve".
   Página das sacolas (sacolas.php): fotos em 'sacolas' > 'fotos' (sacola.jpg, sacola-2.jpg ... sacola-6.jpg).
   Preços, prazo, pedido mínimo e perguntas da página das sacolas: inc/config.php, bloco 'sacolas'.
   Vídeo sem som da página das sacolas: assets/video/sacola-site.mp4 (capa sacola-site-capa.jpg), campo 'video' no bloco 'sacolas'.
+  Sacola laminada: fotos laminada-1.jpg e laminada-2.jpg, vídeo assets/video/sacola-laminada.mp4 (sem som). Config em 'sacolas' > 'laminada'.
