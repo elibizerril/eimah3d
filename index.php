@@ -10,10 +10,12 @@ $destaques = array_filter($c['destaques'], fn($d) => !empty($d['ativo']));
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?= e($c['marca']) ?> · Gráfica e Impressão 3D em Fortaleza</title>
+<title>Impressão 3D, Gráfica e Sacolas Personalizadas em Fortaleza · <?= e($c['marca']) ?></title>
 <meta name="description" content="<?= e($c['descricao']) ?>">
 <meta property="og:type" content="website">
-<meta property="og:title" content="<?= e($c['marca']) ?> · Gráfica e Impressão 3D">
+<meta property="og:title" content="<?= e($c['marca']) ?> · Impressão 3D, Gráfica e Sacolas Personalizadas">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="<?= e($c['marca']) ?>">
 <meta property="og:description" content="<?= e($c['descricao']) ?>">
 <meta property="og:image" content="https://eimah3d.com.br/assets/logo.png">
 <meta property="og:url" content="https://eimah3d.com.br/">
@@ -25,6 +27,21 @@ $destaques = array_filter($c['destaques'], fn($d) => !empty($d['ativo']));
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/site.css?v=2">
+<script type="application/ld+json"><?= json_encode([
+    '@context' => 'https://schema.org',
+    '@type' => 'LocalBusiness',
+    '@id' => 'https://eimah3d.com.br/#empresa',
+    'name' => $c['marca'],
+    'description' => $c['descricao'],
+    'url' => 'https://eimah3d.com.br/',
+    'logo' => 'https://eimah3d.com.br/assets/logo.png',
+    'image' => 'https://eimah3d.com.br/assets/logo.png',
+    'telephone' => '+' . $c['whatsapp_numero'],
+    'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Fortaleza', 'addressRegion' => 'CE', 'addressCountry' => 'BR'],
+    'areaServed' => [['@type' => 'City', 'name' => 'Fortaleza'], ['@type' => 'Country', 'name' => 'Brasil']],
+    'knowsAbout' => ['Impressão 3D', 'Sacolas de papel personalizadas', 'Gráfica', 'Porta-terço 3D', 'Enfeites de Natal 3D', 'Chaveiros personalizados', 'Brindes personalizados'],
+    'sameAs' => array_values(array_map(fn($r) => $r['url'], $c['redes'])),
+], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 </head>
 <body>
 

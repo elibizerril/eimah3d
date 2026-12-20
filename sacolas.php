@@ -15,7 +15,7 @@ $desc = 'Sacolas de papel personalizadas frente e verso, tamanhos G (35×23×9 c
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sacolas de papel personalizadas · <?= e($c['marca']) ?></title>
+<title>Sacolas de Papel Personalizadas com sua Logo em Fortaleza · <?= e($c['marca']) ?></title>
 <meta name="description" content="<?= e($desc) ?>">
 <meta property="og:type" content="product">
 <meta property="og:title" content="Sacolas de papel personalizadas · <?= e($c['marca']) ?>">
