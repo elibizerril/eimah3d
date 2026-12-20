@@ -11,7 +11,7 @@ return [
     'cidade'    => 'Fortaleza-CE',
     'titulo'    => 'Gráfica e impressão 3D sob medida em Fortaleza',
     'frase'     => 'Do cartão de visita à peça 3D: a gente transforma sua ideia em coisa de verdade, com capricho e do seu jeito.',
-    'descricao' => 'Ei Mah 3D: gráfica, impressão 3D, personalizados e brindes em Fortaleza-CE. Peça seu orçamento pelo WhatsApp.',
+    'descricao' => 'Ei Mah 3D: sacolas de papel personalizadas, impressão 3D, gráfica, porta-terço, enfeites, chaveiros, brindes e personalizados em Fortaleza-CE, com envio para todo o Brasil. Orçamento pelo WhatsApp.',
 
     // WhatsApp: só números, com 55 + DDD + número.
     'whatsapp_numero'   => '5585987212189',
