@@ -1,8 +1,8 @@
 <?php
 namespace Opencart\Catalog\Controller\Extension\Eimah3d\Event;
 /**
- * Troca topo, rodapé e página inicial da loja pelos do visual Ei Mah 3D.
- * O resto das páginas continua sendo do OpenCart e só recebe o loja.css.
+ * Troca o topo e o rodapé de todas as páginas da loja, e a página inicial, pelos do visual Ei Mah 3D.
+ * O miolo das outras páginas continua sendo do OpenCart e só recebe o loja.css.
  */
 class Tema extends \Opencart\System\Engine\Controller {
 	private const WHATSAPP = 'https://wa.me/5585987212189?text=';

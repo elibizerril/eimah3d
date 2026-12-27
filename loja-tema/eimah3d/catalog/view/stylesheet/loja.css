@@ -177,7 +177,6 @@ h2 .price-new{font-size:2.1rem}
 .price-old{color:var(--roxo);opacity:.7}
 .price-tax{color:var(--roxo);opacity:.75;font-size:.85rem}
 .rating .fa-star + .fa-star{color:var(--roxo)}
-#content .product-thumb{box-shadow:5px 5px 0 var(--roxo)}
 #product-list,#common-home .row{row-gap:10px}
 
 /* rodapé e WhatsApp */
