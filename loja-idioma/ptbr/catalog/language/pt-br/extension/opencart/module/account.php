@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Conta';
+$_['text_register'] = 'Cadastrar';
+$_['text_login'] = 'Entrar';
+$_['text_logout'] = 'Sair';
+$_['text_forgotten'] = 'Esqueci minha senha';
+$_['text_account'] = 'Minha conta';
+$_['text_edit'] = 'Editar conta';
+$_['text_password'] = 'Senha';
+$_['text_address'] = 'Endereços';
+$_['text_wishlist'] = 'Lista de desejos';
+$_['text_order'] = 'Histórico de pedidos';
+$_['text_download'] = 'Downloads';
+$_['text_reward'] = 'Pontos';
+$_['text_return'] = 'Devoluções';
+$_['text_transaction'] = 'Transações';
+$_['text_newsletter'] = 'Novidades por e-mail';
+$_['text_subscription'] = 'Assinaturas';
+$_['text_payment_method'] = 'Formas de pagamento';
