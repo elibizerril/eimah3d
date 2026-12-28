@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Unidades de peso';
+$_['text_success'] = 'Pronto: você alterou as unidades de peso!';
+$_['text_list'] = 'Lista de unidades de peso';
+$_['text_add'] = 'Adicionar unidade de peso';
+$_['text_edit'] = 'Editar unidade de peso';
+$_['column_title'] = 'Nome da unidade de peso';
+$_['column_unit'] = 'Unidade de peso';
+$_['column_value'] = 'Valor';
+$_['column_action'] = 'Ação';
+$_['entry_title'] = 'Nome da unidade de peso';
+$_['entry_unit'] = 'Unidade de peso';
+$_['entry_value'] = 'Valor';
+$_['help_value'] = 'Quanto vale a sua unidade de peso padrão nesta unidade. Use 1 na unidade padrão.';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as unidades de peso!';
+$_['error_title'] = 'O nome da unidade de peso deve ter entre 3 e 32 caracteres!';
+$_['error_unit'] = 'A unidade de peso deve ter entre 1 e 4 caracteres!';
+$_['error_default'] = 'Atenção: esta unidade de peso não pode ser excluída, porque está em uso como padrão da loja!';
+$_['error_product'] = 'Atenção: esta unidade de peso não pode ser excluída, porque está em uso em %s produtos!';

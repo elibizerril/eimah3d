@@ -1,0 +1,22 @@
+<?php
+$_['heading_title'] = 'Relatório de buscas dos clientes';
+$_['text_extension'] = 'Extensões';
+$_['text_edit'] = 'Editar relatório de buscas dos clientes';
+$_['text_success'] = 'Pronto: você alterou o relatório de buscas dos clientes!';
+$_['text_filter'] = 'Filtro';
+$_['text_guest'] = 'Visitante';
+$_['text_customer'] = '<a href="%s">%s</a>';
+$_['column_keyword'] = 'Palavra-chave';
+$_['column_products'] = 'Produtos encontrados';
+$_['column_category'] = 'Categoria';
+$_['column_customer'] = 'Cliente';
+$_['column_ip'] = 'IP';
+$_['column_date_added'] = 'Data de cadastro';
+$_['entry_date_start'] = 'Data de início';
+$_['entry_date_end'] = 'Data de término';
+$_['entry_keyword'] = 'Palavra-chave';
+$_['entry_customer'] = 'Cliente';
+$_['entry_ip'] = 'IP';
+$_['entry_status'] = 'Situação';
+$_['entry_sort_order'] = 'Ordem';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o relatório de buscas dos clientes!';

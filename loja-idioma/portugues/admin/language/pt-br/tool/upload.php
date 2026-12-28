@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Arquivos enviados';
+$_['text_success'] = 'Pronto: você alterou os arquivos enviados!';
+$_['text_list'] = 'Lista de arquivos enviados';
+$_['text_filter'] = 'Filtro';
+$_['column_name'] = 'Nome do arquivo enviado';
+$_['column_code'] = 'Código';
+$_['column_date_added'] = 'Data de cadastro';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do arquivo enviado';
+$_['entry_filename'] = 'Nome do arquivo';
+$_['entry_date_from'] = 'Data inicial';
+$_['entry_date_to'] = 'Data final';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os arquivos enviados!';
+$_['error_not_found'] = 'Erro: o arquivo %s não foi encontrado!';
+$_['error_headers_sent'] = 'Erro: os cabeçalhos já foram enviados!';
+$_['error_upload'] = 'Não foi possível enviar o arquivo!';
+$_['error_filename'] = 'O nome do arquivo deve ter entre 3 e 128 caracteres!';
+$_['error_file_type'] = 'Tipo de arquivo inválido!';

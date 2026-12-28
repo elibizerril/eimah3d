@@ -1,0 +1,22 @@
+<?php
+$_['heading_title'] = 'Blog';
+$_['text_extension'] = 'Extensões';
+$_['text_success'] = 'Pronto: você alterou o módulo Blog!';
+$_['text_next'] = 'Blog atualizado: %s de %s!';
+$_['text_edit'] = 'Editar módulo Blog';
+$_['text_desc'] = 'Ordem decrescente';
+$_['text_asc'] = 'Ordem crescente';
+$_['text_sort_name'] = 'Nome';
+$_['text_sort_date'] = 'Data de cadastro';
+$_['column_total'] = 'Total';
+$_['entry_name'] = 'Nome do módulo';
+$_['entry_limit'] = 'Limite';
+$_['entry_width'] = 'Largura da imagem';
+$_['entry_height'] = 'Altura da imagem';
+$_['entry_order'] = 'Ordem';
+$_['entry_sort'] = 'Ordenar';
+$_['entry_status'] = 'Situação';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o módulo Blog!';
+$_['error_name'] = 'O nome do módulo deve ter entre 3 e 64 caracteres!';
+$_['error_width'] = 'Informe a largura!';
+$_['error_height'] = 'Informe a altura!';

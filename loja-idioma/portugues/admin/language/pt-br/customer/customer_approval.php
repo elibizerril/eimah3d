@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'Aprovações de clientes';
+$_['text_success'] = 'Pronto: você alterou as aprovações de clientes!';
+$_['text_list'] = 'Lista de aprovações de clientes';
+$_['text_default'] = 'Padrão';
+$_['text_customer'] = 'Cliente';
+$_['text_affiliate'] = 'Afiliado';
+$_['text_filter'] = 'Filtro';
+$_['text_approve'] = 'Aprovar';
+$_['text_deny'] = 'Recusar';
+$_['column_customer'] = 'Cliente';
+$_['column_email'] = 'E-mail';
+$_['column_customer_group'] = 'Tipo de cliente';
+$_['column_type'] = 'Tipo';
+$_['column_date_added'] = 'Data de cadastro';
+$_['column_action'] = 'Ação';
+$_['entry_customer'] = 'Cliente';
+$_['entry_email'] = 'E-mail';
+$_['entry_customer_group'] = 'Tipo de cliente';
+$_['entry_type'] = 'Tipo';
+$_['entry_date_from'] = 'Data inicial';
+$_['entry_date_to'] = 'Data final';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as aprovações de clientes!';

@@ -1,0 +1,24 @@
+<?php
+$_['heading_title'] = 'Endereços da loja';
+$_['text_success'] = 'Pronto: você alterou os endereços da loja!';
+$_['text_list'] = 'Lista de endereços da loja';
+$_['text_add'] = 'Adicionar endereço da loja';
+$_['text_edit'] = 'Editar endereço da loja';
+$_['column_name'] = 'Nome da loja';
+$_['column_address'] = 'Endereço';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome da loja';
+$_['entry_address'] = 'Endereço';
+$_['entry_geocode'] = 'Coordenadas';
+$_['entry_telephone'] = 'Telefone';
+$_['entry_image'] = 'Imagem';
+$_['entry_open'] = 'Horário de atendimento';
+$_['entry_comment'] = 'Comentário';
+$_['help_telephone'] = 'Digite o telefone desta loja.';
+$_['help_geocode'] = 'Digite as coordenadas desta loja.';
+$_['help_open'] = 'Preencha o horário de funcionamento das lojas.';
+$_['help_comment'] = 'Use este campo para avisos aos clientes. Ex.: a loja não aceita cheques.';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os endereços da loja!';
+$_['error_name'] = 'O nome da loja deve ter entre 3 e 32 caracteres!';
+$_['error_address'] = 'O endereço deve ter entre 3 e 128 caracteres!';
+$_['error_telephone'] = 'O telefone deve ter entre 3 e 32 caracteres!';

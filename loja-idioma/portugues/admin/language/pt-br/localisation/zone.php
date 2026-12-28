@@ -1,0 +1,21 @@
+<?php
+$_['heading_title'] = 'Estados';
+$_['text_success'] = 'Pronto: você alterou os estados!';
+$_['text_list'] = 'Lista de estados';
+$_['text_add'] = 'Adicionar estado';
+$_['text_edit'] = 'Editar estado';
+$_['text_filter'] = 'Filtro';
+$_['column_name'] = 'Nome do estado';
+$_['column_code'] = 'Sigla do estado';
+$_['column_country'] = 'País';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do estado';
+$_['entry_code'] = 'Sigla do estado';
+$_['entry_country'] = 'País';
+$_['entry_status'] = 'Situação';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os estados!';
+$_['error_name'] = 'O nome do estado deve ter entre 1 e 128 caracteres!';
+$_['error_default'] = 'Atenção: este estado não pode ser excluído, porque está em uso como padrão da loja!';
+$_['error_store'] = 'Atenção: este estado não pode ser excluído, porque está em uso em %s lojas!';
+$_['error_address'] = 'Atenção: este estado não pode ser excluído, porque está em uso em %s endereços de clientes!';
+$_['error_zone_to_geo_zone'] = 'Atenção: este estado não pode ser excluído, porque está em uso em %s estados em regiões geográficas!';

@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'Editor de textos';
+$_['text_success'] = 'Pronto: você alterou o editor de textos!';
+$_['text_list'] = 'Lista de traduções';
+$_['text_add'] = 'Adicionar tradução';
+$_['text_edit'] = 'Editar tradução';
+$_['text_default'] = 'Padrão';
+$_['text_store'] = 'Loja';
+$_['text_language'] = 'Idioma';
+$_['column_store'] = 'Loja';
+$_['column_language'] = 'Idioma';
+$_['column_route'] = 'Rota';
+$_['column_key'] = 'Chave';
+$_['column_value'] = 'Valor';
+$_['column_action'] = 'Ação';
+$_['entry_store'] = 'Loja';
+$_['entry_language'] = 'Idioma';
+$_['entry_route'] = 'Rota';
+$_['entry_key'] = 'Chave';
+$_['entry_default'] = 'Padrão';
+$_['entry_value'] = 'Valor';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o editor de textos!';
+$_['error_key'] = 'A chave deve ter entre 3 e 64 caracteres!';

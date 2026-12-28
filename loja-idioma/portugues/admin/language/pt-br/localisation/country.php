@@ -1,0 +1,26 @@
+<?php
+$_['heading_title'] = 'Países';
+$_['text_success'] = 'Pronto: você alterou os países!';
+$_['text_list'] = 'Lista de países';
+$_['text_add'] = 'Adicionar país';
+$_['text_edit'] = 'Editar país';
+$_['text_filter'] = 'Filtro';
+$_['column_name'] = 'Nome do país';
+$_['column_iso_code_2'] = 'Código ISO (2)';
+$_['column_iso_code_3'] = 'Código ISO (3)';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do país';
+$_['entry_iso_code_2'] = 'Código ISO (2)';
+$_['entry_iso_code_3'] = 'Código ISO (3)';
+$_['entry_address_format'] = 'Formato de endereço';
+$_['entry_postcode_required'] = 'CEP obrigatório';
+$_['entry_status'] = 'Situação';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os países!';
+$_['error_name'] = 'O nome do país deve ter entre 1 e 128 caracteres!';
+$_['error_iso_code_2'] = 'O código ISO (2) deve ter 2 caracteres!';
+$_['error_iso_code_3'] = 'O código ISO (3) deve ter 3 caracteres!';
+$_['error_default'] = 'Atenção: este país não pode ser excluído, porque está em uso como padrão da loja!';
+$_['error_store'] = 'Atenção: este país não pode ser excluído, porque está em uso em %s lojas!';
+$_['error_address'] = 'Atenção: este país não pode ser excluído, porque está em uso em %s endereços de clientes!';
+$_['error_zone'] = 'Atenção: este país não pode ser excluído, porque está em uso em %s estados!';
+$_['error_zone_to_geo_zone'] = 'Atenção: este país não pode ser excluído, porque está em uso em %s estados em regiões geográficas!';

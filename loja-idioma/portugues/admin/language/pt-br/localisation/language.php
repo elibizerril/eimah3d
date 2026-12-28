@@ -1,0 +1,27 @@
+<?php
+$_['heading_title'] = 'Idiomas';
+$_['text_success'] = 'Pronto: você alterou os idiomas!';
+$_['text_list'] = 'Lista de idiomas';
+$_['text_add'] = 'Adicionar idioma';
+$_['text_edit'] = 'Editar idioma';
+$_['column_name'] = 'Nome do idioma';
+$_['column_code'] = 'Código';
+$_['column_sort_order'] = 'Ordem';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do idioma';
+$_['entry_code'] = 'Código';
+$_['entry_extension'] = 'Extensão';
+$_['entry_locale'] = 'Código regional';
+$_['entry_status'] = 'Situação';
+$_['entry_sort_order'] = 'Ordem';
+$_['help_locale'] = 'Exemplo: pt_BR.UTF-8,pt_BR,pt-br,portuguese';
+$_['help_status'] = 'Mostra ou esconde na lista de idiomas';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os idiomas!';
+$_['error_exists'] = 'Atenção: você já adicionou este idioma!';
+$_['error_name'] = 'O nome do idioma deve ter entre 1 e 32 caracteres!';
+$_['error_code'] = 'O código do idioma deve ter entre 2 e 5 caracteres!';
+$_['error_locale'] = 'Informe o código regional!';
+$_['error_default'] = 'Atenção: este idioma não pode ser excluído, porque está em uso como padrão da loja!';
+$_['error_admin'] = 'Atenção: este idioma não pode ser excluído, porque está em uso como idioma do painel!';
+$_['error_store'] = 'Atenção: este idioma não pode ser excluído, porque está em uso em %s lojas!';
+$_['error_order'] = 'Atenção: este idioma não pode ser excluído, porque está em uso em %s pedidos!';

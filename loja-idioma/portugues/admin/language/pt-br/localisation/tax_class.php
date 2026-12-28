@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'Classes de imposto';
+$_['text_success'] = 'Pronto: você alterou as classes de imposto!';
+$_['text_list'] = 'Lista de classes de imposto';
+$_['text_add'] = 'Adicionar classe de imposto';
+$_['text_edit'] = 'Editar classe de imposto';
+$_['text_tax_class'] = 'Classe de imposto';
+$_['text_tax_rate'] = 'Alíquotas de imposto';
+$_['text_shipping'] = 'Endereço de entrega';
+$_['text_payment'] = 'Endereço de cobrança';
+$_['text_store'] = 'Endereço da loja';
+$_['column_title'] = 'Nome da classe de imposto';
+$_['column_action'] = 'Ação';
+$_['entry_title'] = 'Nome da classe de imposto';
+$_['entry_description'] = 'Descrição';
+$_['entry_rate'] = 'Alíquota de imposto';
+$_['entry_based'] = 'Com base em';
+$_['entry_geo_zone'] = 'Região geográfica';
+$_['entry_priority'] = 'Prioridade';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as classes de imposto!';
+$_['error_title'] = 'O nome da classe de imposto deve ter entre 3 e 32 caracteres!';
+$_['error_description'] = 'A descrição deve ter entre 3 e 255 caracteres!';
+$_['error_product'] = 'Atenção: esta classe de imposto não pode ser excluída, porque está em uso em %s produtos!';

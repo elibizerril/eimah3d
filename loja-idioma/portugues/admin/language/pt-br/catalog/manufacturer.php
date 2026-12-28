@@ -1,0 +1,25 @@
+<?php
+$_['heading_title'] = 'Marcas';
+$_['text_success'] = 'Pronto: você alterou as marcas!';
+$_['text_list'] = 'Lista de marcas';
+$_['text_add'] = 'Adicionar marca';
+$_['text_edit'] = 'Editar marca';
+$_['text_default'] = 'Padrão';
+$_['text_keyword'] = 'Não use espaços: troque por - e confira se a URL amigável é única em toda a loja.';
+$_['column_image'] = 'Imagem';
+$_['column_name'] = 'Nome da marca';
+$_['column_sort_order'] = 'Ordem';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome da marca';
+$_['entry_store'] = 'Lojas';
+$_['entry_keyword'] = 'Palavra-chave';
+$_['entry_image'] = 'Imagem';
+$_['entry_sort_order'] = 'Ordem';
+$_['entry_layout'] = 'Layout próprio';
+$_['error_warning'] = 'Atenção: confira os erros no formulário!';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as marcas!';
+$_['error_name'] = 'O nome da marca deve ter entre 1 e 64 caracteres!';
+$_['error_keyword'] = 'A URL amigável deve ter entre 1 e 64 caracteres!';
+$_['error_keyword_exists'] = 'A URL amigável precisa ser única!';
+$_['error_keyword_character'] = 'A palavra-chave só pode ter os caracteres a-z, 0-9, - e _!';
+$_['error_product'] = 'Atenção: esta marca não pode ser excluída, porque está em uso em %s produtos!';

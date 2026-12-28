@@ -1,0 +1,22 @@
+<?php
+$_['heading_title'] = 'Identificadores';
+$_['text_success'] = 'Pronto: você alterou os identificadores!';
+$_['text_list'] = 'Lista de identificadores';
+$_['text_add'] = 'Adicionar identificador';
+$_['text_edit'] = 'Editar identificador';
+$_['text_regex'] = 'Regex';
+$_['column_name'] = 'Nome do identificador';
+$_['column_code'] = 'Código';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do identificador';
+$_['entry_code'] = 'Código';
+$_['entry_validation'] = 'Validação';
+$_['entry_status'] = 'Situação';
+$_['help_name'] = 'Exemplo: código interno (SKU), código de barras (EAN), ISBN ou código do fabricante (MPN)';
+$_['help_code'] = 'Exemplo: SKU, UPC, EAN, JAN, ISBN ou MPN';
+$_['help_regex'] = 'Use regex. Ex.: /[^a-zA-Z0-9_-]/';
+$_['help_status'] = 'Mostrar o identificador na página do produto';
+$_['error_warning'] = 'Atenção: confira os erros no formulário!';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os identificadores!';
+$_['error_name'] = 'O nome do identificador deve ter entre 1 e 64 caracteres!';
+$_['error_code'] = 'O código do identificador deve ter entre 3 e 48 caracteres!';

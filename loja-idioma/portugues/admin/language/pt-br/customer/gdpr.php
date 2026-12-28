@@ -1,0 +1,27 @@
+<?php
+$_['heading_title'] = 'Solicitações LGPD';
+$_['text_success'] = 'Pronto: você alterou as solicitações LGPD!';
+$_['text_list'] = 'Lista de solicitações LGPD';
+$_['text_info'] = 'As exclusões de conta (<strong>LGPD</strong>) são feitas depois de <strong>%s dias</strong>, para que antifraude, contestações e reembolsos possam ser processados.';
+$_['text_approve'] = 'Aprovar';
+$_['text_deny'] = 'Recusar';
+$_['text_delete'] = 'Excluir';
+$_['text_unverified'] = 'Não verificada';
+$_['text_pending'] = 'Pendente';
+$_['text_processing'] = 'Em andamento';
+$_['text_complete'] = 'Concluída';
+$_['text_denied'] = 'Negada';
+$_['text_export'] = 'Exportar';
+$_['text_remove'] = 'Remover';
+$_['text_filter'] = 'Filtro';
+$_['column_email'] = 'E-mail';
+$_['column_request'] = 'Solicitação';
+$_['column_status'] = 'Situação';
+$_['column_date_added'] = 'Data de cadastro';
+$_['column_action'] = 'Ação';
+$_['entry_email'] = 'E-mail';
+$_['entry_action'] = 'Ação';
+$_['entry_status'] = 'Situação';
+$_['entry_date_from'] = 'Data inicial';
+$_['entry_date_to'] = 'Data final';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as solicitações LGPD!';
