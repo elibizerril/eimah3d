@@ -1,0 +1,20 @@
+<?php
+$_['heading_title'] = 'Editor de tema';
+$_['text_success'] = 'Pronto: você alterou os temas!';
+$_['text_add'] = 'Adicionar tema';
+$_['text_edit'] = 'Editar tema';
+$_['text_default'] = 'Padrão';
+$_['text_extension'] = 'Extensões';
+$_['text_code'] = 'Editor de código do tema';
+$_['text_twig'] = 'O editor de tema usa a linguagem Twig. Veja a <a href="https://twig.symfony.com/doc/" target="_blank" class="alert-link">sintaxe do Twig aqui</a>.';
+$_['column_store'] = 'Loja';
+$_['column_route'] = 'Rota';
+$_['column_status'] = 'Situação';
+$_['column_date_added'] = 'Data de cadastro';
+$_['column_action'] = 'Ação';
+$_['entry_store'] = 'Loja';
+$_['entry_route'] = 'Escolha o modelo';
+$_['entry_code'] = 'Código';
+$_['entry_status'] = 'Situação';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o editor de tema!';
+$_['error_file'] = 'Atenção: o arquivo do modelo não existe!';

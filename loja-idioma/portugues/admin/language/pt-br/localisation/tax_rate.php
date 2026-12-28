@@ -1,0 +1,22 @@
+<?php
+$_['heading_title'] = 'Alíquotas de imposto';
+$_['text_success'] = 'Pronto: você alterou as alíquotas de imposto!';
+$_['text_list'] = 'Lista de alíquotas de imposto';
+$_['text_add'] = 'Adicionar alíquota de imposto';
+$_['text_edit'] = 'Editar alíquota de imposto';
+$_['text_percent'] = 'Porcentagem';
+$_['text_amount'] = 'Valor fixo';
+$_['column_name'] = 'Nome do imposto';
+$_['column_rate'] = 'Alíquota de imposto';
+$_['column_type'] = 'Tipo';
+$_['column_geo_zone'] = 'Região geográfica';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do imposto';
+$_['entry_rate'] = 'Alíquota de imposto';
+$_['entry_type'] = 'Tipo';
+$_['entry_customer_group'] = 'Tipo de cliente';
+$_['entry_geo_zone'] = 'Região geográfica';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as alíquotas de imposto!';
+$_['error_tax_rule'] = 'Atenção: esta alíquota de imposto não pode ser excluída, porque está em uso em %s classes de imposto!';
+$_['error_name'] = 'O nome do imposto deve ter entre 3 e 32 caracteres!';
+$_['error_rate'] = 'Informe a alíquota de imposto!';

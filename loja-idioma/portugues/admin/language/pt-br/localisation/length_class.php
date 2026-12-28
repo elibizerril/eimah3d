@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Unidades de comprimento';
+$_['text_success'] = 'Pronto: você alterou as unidades de comprimento!';
+$_['text_list'] = 'Lista de unidades de comprimento';
+$_['text_add'] = 'Adicionar unidade de comprimento';
+$_['text_edit'] = 'Editar unidade de comprimento';
+$_['column_title'] = 'Nome da unidade de comprimento';
+$_['column_unit'] = 'Unidade de comprimento';
+$_['column_value'] = 'Valor';
+$_['column_action'] = 'Ação';
+$_['entry_title'] = 'Nome da unidade de comprimento';
+$_['entry_unit'] = 'Unidade de comprimento';
+$_['entry_value'] = 'Valor';
+$_['help_value'] = 'Quanto vale a sua unidade de comprimento padrão nesta unidade. Use 1 na unidade padrão.';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as unidades de comprimento!';
+$_['error_title'] = 'O nome da unidade de comprimento deve ter entre 3 e 32 caracteres!';
+$_['error_unit'] = 'A unidade de comprimento deve ter entre 1 e 4 caracteres!';
+$_['error_default'] = 'Atenção: esta unidade de comprimento não pode ser excluída, porque está em uso como padrão da loja!';
+$_['error_product'] = 'Atenção: esta unidade de comprimento não pode ser excluída, porque está em uso em %s produtos!';

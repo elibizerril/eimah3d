@@ -1,0 +1,27 @@
+<?php
+$_['heading_title'] = 'Perfil';
+$_['text_success'] = 'Pronto: você alterou seu perfil!';
+$_['text_edit'] = 'Editar seu perfil';
+$_['text_user'] = 'Dados do usuário';
+$_['text_password'] = 'Senha';
+$_['entry_username'] = 'Usuário';
+$_['entry_password'] = 'Senha';
+$_['entry_confirm'] = 'Confirmar';
+$_['entry_firstname'] = 'Nome';
+$_['entry_lastname'] = 'Sobrenome';
+$_['entry_email'] = 'E-mail';
+$_['entry_image'] = 'Imagem';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar seu perfil!';
+$_['error_username_exists'] = 'Atenção: este nome de usuário já está em uso!';
+$_['error_username'] = 'O nome de usuário deve ter entre 3 e 20 caracteres!';
+$_['error_firstname'] = 'O nome deve ter entre 1 e 32 caracteres!';
+$_['error_lastname'] = 'O sobrenome deve ter entre 1 e 32 caracteres!';
+$_['error_email'] = 'O e-mail não parece ser válido!';
+$_['error_email_exists'] = 'Atenção: este e-mail já está cadastrado!';
+$_['error_password'] = 'A senha deve conter %s e ter entre %d e 20 caracteres!';
+$_['error_password_uppercase'] = 'letra maiúscula';
+$_['error_password_lowercase'] = 'letra minúscula';
+$_['error_password_number'] = 'número';
+$_['error_password_symbol'] = 'símbolo';
+$_['error_password_length'] = 'A senha deve ter entre %d e 20 caracteres!';
+$_['error_confirm'] = 'A senha e a confirmação não são iguais!';

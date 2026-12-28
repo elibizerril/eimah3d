@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Banners';
+$_['text_success'] = 'Pronto: você alterou os banners!';
+$_['text_list'] = 'Lista de banners';
+$_['text_add'] = 'Adicionar banner';
+$_['text_edit'] = 'Editar banner';
+$_['text_default'] = 'Padrão';
+$_['column_name'] = 'Nome do banner';
+$_['column_status'] = 'Situação';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do banner';
+$_['entry_title'] = 'Título';
+$_['entry_link'] = 'Link';
+$_['entry_image'] = 'Imagem';
+$_['entry_status'] = 'Situação';
+$_['entry_sort_order'] = 'Ordem';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os banners!';
+$_['error_name'] = 'O nome do banner deve ter entre 3 e 64 caracteres!';
+$_['error_title'] = 'O título do banner deve ter entre 2 e 64 caracteres!';

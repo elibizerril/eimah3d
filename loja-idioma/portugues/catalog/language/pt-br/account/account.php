@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'Minha conta';
+$_['text_account'] = 'Conta';
+$_['text_my_account'] = 'Minha conta';
+$_['text_my_orders'] = 'Meus pedidos';
+$_['text_my_affiliate'] = 'Minha conta de afiliado';
+$_['text_my_newsletter'] = 'Novidades por e-mail';
+$_['text_edit'] = 'Editar os dados da conta';
+$_['text_password'] = 'Alterar a senha';
+$_['text_address'] = 'Editar os endereços';
+$_['text_payment_method'] = 'Formas de pagamento salvas';
+$_['text_wishlist'] = 'Editar a lista de desejos';
+$_['text_order'] = 'Ver o histórico de pedidos';
+$_['text_subscription'] = 'Assinaturas';
+$_['text_download'] = 'Downloads';
+$_['text_reward'] = 'Seus pontos';
+$_['text_return'] = 'Ver as solicitações de devolução';
+$_['text_transaction'] = 'Suas transações';
+$_['text_newsletter'] = 'Receber ou cancelar as novidades por e-mail';
+$_['text_transactions'] = 'Transações';
+$_['text_affiliate_add'] = 'Cadastrar conta de afiliado';
+$_['text_affiliate_edit'] = 'Editar os dados de afiliado';
+$_['text_tracking'] = 'Código de rastreamento de afiliado';

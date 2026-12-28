@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Relatório de produtos comprados';
+$_['text_extension'] = 'Extensões';
+$_['text_edit'] = 'Editar relatório de produtos comprados';
+$_['text_success'] = 'Pronto: você alterou o relatório de produtos comprados!';
+$_['text_filter'] = 'Filtro';
+$_['text_all_status'] = 'Todas as situações';
+$_['column_date_start'] = 'Data de início';
+$_['column_date_end'] = 'Data de término';
+$_['column_name'] = 'Nome do produto';
+$_['column_model'] = 'Modelo';
+$_['column_quantity'] = 'Quantidade';
+$_['column_total'] = 'Total';
+$_['entry_date_start'] = 'Data de início';
+$_['entry_date_end'] = 'Data de término';
+$_['entry_order_status'] = 'Situação do pedido';
+$_['entry_status'] = 'Situação';
+$_['entry_sort_order'] = 'Ordem';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o relatório de produtos comprados!';

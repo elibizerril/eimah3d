@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Esqueceu sua senha?';
+$_['heading_reset'] = 'Redefinir sua senha';
+$_['text_email'] = 'Digite o e-mail da sua conta e clique em enviar para receber o link de redefinição da senha.';
+$_['text_success'] = 'Enviamos um link de confirmação para o seu e-mail de administrador.';
+$_['text_password'] = 'Digite a nova senha que você quer usar.';
+$_['text_reset'] = 'Sua senha foi atualizada.';
+$_['entry_password'] = 'Senha';
+$_['entry_confirm'] = 'Confirmar';
+$_['entry_email'] = 'E-mail';
+$_['error_email'] = 'Atenção: este e-mail não foi encontrado no nosso cadastro!';
+$_['error_code'] = 'O código de redefinição não confere!';
+$_['error_password'] = 'A senha deve conter %s e ter entre %d e 20 caracteres!';
+$_['error_password_uppercase'] = 'letra maiúscula';
+$_['error_password_lowercase'] = 'letra minúscula';
+$_['error_password_number'] = 'número';
+$_['error_password_symbol'] = 'símbolo';
+$_['error_password_length'] = 'A senha deve ter entre %d e 40 caracteres!';
+$_['error_confirm'] = 'A senha e a confirmação não são iguais!';

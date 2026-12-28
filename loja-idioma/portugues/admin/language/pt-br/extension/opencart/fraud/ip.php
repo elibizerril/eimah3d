@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'IP';
+$_['text_extension'] = 'Extensões';
+$_['text_fraud'] = 'Antifraude';
+$_['text_success'] = 'Pronto: você alterou o antifraude por IP!';
+$_['text_edit'] = 'Editar antifraude por IP';
+$_['text_ip_add'] = 'Adicionar endereço IP';
+$_['text_ip_list'] = 'Lista de IPs suspeitos';
+$_['column_ip'] = 'IP';
+$_['column_total'] = 'Total de contas';
+$_['column_date_added'] = 'Data de cadastro';
+$_['column_action'] = 'Ação';
+$_['entry_ip'] = 'IP';
+$_['entry_status'] = 'Situação';
+$_['entry_order_status'] = 'Situação do pedido';
+$_['help_order_status'] = 'Pedidos de clientes com IP bloqueado recebem esta situação e não passam para concluído automaticamente.';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o antifraude por IP!';
+$_['error_required'] = 'Informe o endereço IP!';
+$_['error_invalid'] = 'Endereço IP inválido!';

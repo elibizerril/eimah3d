@@ -1,0 +1,21 @@
+<?php
+$_['text_reviews'] = '%s avaliações';
+$_['text_write'] = 'Escrever avaliação';
+$_['text_login'] = '<a href="%s">Entre</a> ou <a href="%s">cadastre-se</a> para avaliar';
+$_['text_no_results'] = 'Seja a primeira pessoa a avaliar este produto.';
+$_['text_note'] = '<span class="text-danger">Obs.:</span> o HTML não é interpretado!';
+$_['text_success'] = 'Obrigado pela sua avaliação. Ela foi enviada para aprovação.';
+$_['entry_author'] = 'Seu nome';
+$_['entry_review'] = 'Sua avaliação';
+$_['entry_rating'] = 'Avaliação';
+$_['entry_good'] = 'Bom';
+$_['entry_bad'] = 'Ruim';
+$_['tab_review'] = 'Avaliações (%s)';
+$_['error_token'] = 'Atenção: a sessão da avaliação expirou!';
+$_['error_product'] = 'Atenção: o produto não foi encontrado!';
+$_['error_author'] = 'O nome deve ter entre 3 e 25 caracteres!';
+$_['error_text'] = 'A avaliação deve ter entre 25 e 1000 caracteres!';
+$_['error_rating'] = 'Escolha uma nota para a avaliação!';
+$_['error_login'] = 'Entre na sua conta para avaliar o produto!';
+$_['error_purchased'] = 'Só quem comprou este produto pode avaliar!';
+$_['error_status'] = 'As avaliações estão desativadas!';

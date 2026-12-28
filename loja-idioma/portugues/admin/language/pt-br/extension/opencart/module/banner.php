@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'Banner';
+$_['text_extension'] = 'Extensões';
+$_['text_success'] = 'Pronto: você alterou o módulo Banner!';
+$_['text_edit'] = 'Editar módulo Banner';
+$_['text_slide'] = 'Deslizar';
+$_['text_fade'] = 'Esmaecer';
+$_['entry_name'] = 'Nome do módulo';
+$_['entry_banner'] = 'Banner';
+$_['entry_effect'] = 'Efeito';
+$_['entry_items'] = 'Itens por slide';
+$_['entry_controls'] = 'Controles';
+$_['entry_indicators'] = 'Indicadores';
+$_['entry_interval'] = 'Intervalo';
+$_['entry_width'] = 'Largura';
+$_['entry_height'] = 'Altura';
+$_['entry_status'] = 'Situação';
+$_['help_items'] = 'Quantos itens mostrar em cada slide.';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o módulo Banner!';
+$_['error_name'] = 'O nome do módulo deve ter entre 3 e 64 caracteres!';
+$_['error_interval'] = 'Informe o intervalo!';
+$_['error_width'] = 'Informe a largura!';
+$_['error_height'] = 'Informe a altura!';

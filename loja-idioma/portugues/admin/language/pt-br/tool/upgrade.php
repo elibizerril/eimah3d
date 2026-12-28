@@ -1,0 +1,22 @@
+<?php
+$_['heading_title'] = 'Atualização';
+$_['text_success'] = 'Você está usando a versão mais recente, %s!';
+$_['text_upgrade'] = 'Verificar a versão mais recente';
+$_['text_information'] = 'Dados da versão';
+$_['text_current_version'] = 'Versão atual';
+$_['text_latest_version'] = 'Versão mais recente';
+$_['text_date_added'] = 'Data de lançamento';
+$_['text_change'] = 'Lista de mudanças';
+$_['text_status'] = 'Situação da atualização';
+$_['text_ready'] = 'Clique no botão de atualização para instalar a versão mais recente...';
+$_['text_download'] = 'Baixando a versão mais recente...';
+$_['text_install'] = 'Copiando os arquivos...';
+$_['text_patch'] = 'Aplicando as correções...';
+$_['button_upgrade'] = 'Atualização';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar as atualizações!';
+$_['error_version'] = 'Esta versão é mais antiga que a atual!';
+$_['error_download'] = 'Não foi possível baixar a atualização!';
+$_['error_file'] = 'O arquivo da atualização não foi encontrado!';
+$_['error_directory'] = 'Não foi possível criar a pasta %s!';
+$_['error_copy'] = 'Não foi possível copiar o arquivo %s para %s!';
+$_['error_unzip'] = 'Não foi possível abrir o arquivo zip!';

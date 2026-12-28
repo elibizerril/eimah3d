@@ -1,0 +1,25 @@
+<?php
+$_['heading_title'] = 'Atividade recente';
+$_['text_extension'] = 'Extensões';
+$_['text_success'] = 'Pronto: você alterou a atividade recente do painel!';
+$_['text_edit'] = 'Editar atividade recente';
+$_['text_activity_register'] = '<a href="customer_id=%d">%s</a> criou uma conta.';
+$_['text_activity_edit'] = '<a href="customer_id=%d">%s</a> atualizou os dados da conta.';
+$_['text_activity_password'] = '<a href="customer_id=%d">%s</a> alterou a senha da conta.';
+$_['text_activity_reset'] = '<a href="customer_id=%d">%s</a> redefiniu a senha da conta.';
+$_['text_activity_login'] = '<a href="customer_id=%d">%s</a> entrou na conta.';
+$_['text_activity_forgotten'] = '<a href="customer_id=%d">%s</a> pediu para redefinir a senha.';
+$_['text_activity_address_add'] = '<a href="customer_id=%d">%s</a> adicionou um endereço.';
+$_['text_activity_address_edit'] = '<a href="customer_id=%d">%s</a> atualizou um endereço.';
+$_['text_activity_address_delete'] = '<a href="customer_id=%d">%s</a> excluiu um endereço.';
+$_['text_activity_return_account'] = '<a href="customer_id=%d">%s</a> pediu uma <a href="return_id=%d">devolução</a>.';
+$_['text_activity_return_guest'] = '%s pediu uma <a href="return_id=%d">devolução</a>.';
+$_['text_activity_order_account'] = '<a href="customer_id=%d">%s</a> fez um <a href="order_id=%d">novo pedido</a>.';
+$_['text_activity_order_guest'] = '%s fez um <a href="order_id=%d">novo pedido</a>.';
+$_['text_activity_affiliate_add'] = '<a href="customer_id=%d">%s</a> criou uma conta de afiliado.';
+$_['text_activity_affiliate_edit'] = '<a href="customer_id=%d">%s</a> atualizou os dados de afiliado.';
+$_['text_activity_transaction'] = '<a href="customer_id=%d">%s</a> recebeu comissão por um novo <a href="order_id=%d">pedido</a>.';
+$_['entry_status'] = 'Situação';
+$_['entry_sort_order'] = 'Ordem';
+$_['entry_width'] = 'Largura';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar a atividade recente do painel!';

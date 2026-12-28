@@ -1,0 +1,22 @@
+<?php
+$_['heading_title'] = 'Buscar';
+$_['heading_tag'] = 'Tag - ';
+$_['text_search'] = 'Produtos encontrados na busca';
+$_['text_keyword'] = 'Palavras-chave';
+$_['text_category'] = 'Todas as categorias';
+$_['text_sub_category'] = 'Buscar nas subcategorias';
+$_['text_no_results'] = 'Nenhum produto corresponde à busca.';
+$_['text_compare'] = 'Comparar produtos (%s)';
+$_['text_sort'] = 'Ordenar por';
+$_['text_default'] = 'Padrão';
+$_['text_name_asc'] = 'Nome (A - Z)';
+$_['text_name_desc'] = 'Nome (Z - A)';
+$_['text_price_asc'] = 'Preço (menor &gt; maior)';
+$_['text_price_desc'] = 'Preço (maior &gt; menor)';
+$_['text_rating_asc'] = 'Avaliação (menor)';
+$_['text_rating_desc'] = 'Avaliação (maior)';
+$_['text_model_asc'] = 'Modelo (A - Z)';
+$_['text_model_desc'] = 'Modelo (Z - A)';
+$_['text_limit'] = 'Mostrar';
+$_['entry_search'] = 'O que você procura';
+$_['entry_description'] = 'Buscar nas descrições dos produtos';

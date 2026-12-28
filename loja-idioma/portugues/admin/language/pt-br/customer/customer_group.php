@@ -1,0 +1,19 @@
+<?php
+$_['heading_title'] = 'Tipos de cliente';
+$_['text_success'] = 'Pronto: você alterou os tipos de cliente!';
+$_['text_list'] = 'Lista de tipos de cliente';
+$_['text_add'] = 'Adicionar tipo de cliente';
+$_['text_edit'] = 'Editar tipo de cliente';
+$_['column_name'] = 'Nome do tipo de cliente';
+$_['column_sort_order'] = 'Ordem';
+$_['column_action'] = 'Ação';
+$_['entry_name'] = 'Nome do tipo de cliente';
+$_['entry_description'] = 'Descrição';
+$_['entry_approval'] = 'Aprovar novos clientes';
+$_['entry_sort_order'] = 'Ordem';
+$_['help_approval'] = 'O cliente só pode entrar depois de aprovado por um administrador.';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os tipos de cliente!';
+$_['error_name'] = 'O nome do tipo de cliente deve ter entre 3 e 32 caracteres!';
+$_['error_default'] = 'Atenção: este tipo de cliente não pode ser excluído, porque está em uso como padrão da loja!';
+$_['error_store'] = 'Atenção: este tipo de cliente não pode ser excluído, porque está em uso em %s lojas!';
+$_['error_customer'] = 'Atenção: este tipo de cliente não pode ser excluído, porque está em uso em %s clientes!';

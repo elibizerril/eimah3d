@@ -1,0 +1,26 @@
+<?php
+$_['text_subject'] = '%s - Exportação dos seus dados concluída!';
+$_['text_request'] = 'Exportar dados pessoais';
+$_['text_hello'] = 'Olá <strong>%s</strong>,';
+$_['text_user'] = 'Usuário';
+$_['text_gdpr'] = 'Seu pedido foi concluído. Veja abaixo os seus dados pessoais.';
+$_['text_account'] = 'Conta';
+$_['text_customer'] = 'Dados pessoais';
+$_['text_address'] = 'Endereço';
+$_['text_addresses'] = 'Endereços';
+$_['text_name'] = 'Nome do cliente';
+$_['text_recipient'] = 'Destinatário';
+$_['text_email'] = 'E-mail';
+$_['text_telephone'] = 'Telefone';
+$_['text_company'] = 'Empresa';
+$_['text_address_1'] = 'Endereço';
+$_['text_address_2'] = 'Complemento e bairro';
+$_['text_postcode'] = 'CEP';
+$_['text_city'] = 'Cidade';
+$_['text_country'] = 'País';
+$_['text_zone'] = 'Estado';
+$_['text_history'] = 'Histórico de acessos';
+$_['text_ip'] = 'IP';
+$_['text_date_added'] = 'Data de cadastro';
+$_['text_contact'] = 'Para mais informações, fale com a loja aqui:';
+$_['text_thanks'] = 'Obrigado,';

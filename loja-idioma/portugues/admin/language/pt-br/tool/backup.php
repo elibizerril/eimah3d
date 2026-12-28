@@ -1,0 +1,23 @@
+<?php
+$_['heading_title'] = 'Backup e restauração';
+$_['text_success'] = 'O banco de dados foi alterado!';
+$_['text_progress'] = 'Andamento do backup';
+$_['text_backup'] = 'Copiando a tabela %s, registros %s a %s';
+$_['text_restore'] = 'Restaurando %s de %s';
+$_['text_option'] = 'Opções de backup';
+$_['text_history'] = 'Histórico de backups';
+$_['text_import'] = 'Para backups grandes, é melhor enviar o arquivo SQL por FTP para a pasta <strong>~/storage/backup/</strong>.';
+$_['column_filename'] = 'Nome do arquivo';
+$_['column_size'] = 'Tamanho';
+$_['column_date_added'] = 'Data de cadastro';
+$_['column_action'] = 'Ação';
+$_['entry_progress'] = 'Andamento';
+$_['entry_export'] = 'Exportar';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar o backup e a restauração!';
+$_['error_table'] = 'A tabela %s não está na lista permitida!';
+$_['error_file'] = 'O arquivo não foi encontrado!';
+$_['error_file_type'] = 'Tipo de arquivo inválido!';
+$_['error_directory'] = 'A pasta não foi encontrada!';
+$_['error_not_found'] = 'Erro: o arquivo %s não foi encontrado!';
+$_['error_headers_sent'] = 'Erro: os cabeçalhos já foram enviados!';
+$_['error_upload_size'] = 'O arquivo enviado não pode ser maior que %s!';

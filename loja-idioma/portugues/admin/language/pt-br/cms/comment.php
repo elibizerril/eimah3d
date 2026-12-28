@@ -1,0 +1,20 @@
+<?php
+$_['heading_title'] = 'Comentários dos artigos';
+$_['text_success'] = 'Pronto: você alterou os comentários dos artigos!';
+$_['text_next'] = 'Notas de %s a %s de %s comentários atualizadas!';
+$_['text_list'] = 'Lista de comentários dos artigos';
+$_['text_filter'] = 'Filtro';
+$_['text_by'] = 'por';
+$_['text_info'] = 'Dados do comentário';
+$_['text_rating'] = 'Nota:';
+$_['column_comment'] = 'Comentário';
+$_['column_action'] = 'Ação';
+$_['entry_keyword'] = 'Palavra-chave';
+$_['entry_article'] = 'Artigo';
+$_['entry_customer'] = 'Cliente';
+$_['entry_status'] = 'Situação';
+$_['entry_date_from'] = 'Data inicial';
+$_['entry_date_to'] = 'Data final';
+$_['button_spam'] = 'Spam';
+$_['button_rating'] = 'Calcular as notas';
+$_['error_permission'] = 'Atenção: você não tem permissão para alterar os comentários dos artigos!';
